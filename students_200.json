@@ -1,0 +1,1202 @@
+[
+  {
+    "student_id": "S001",
+    "name": "Daniel Garcia",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S002",
+    "name": "Daniel Thomas",
+    "dept": "IT",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S003",
+    "name": "Jane Martin",
+    "dept": "EEE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S004",
+    "name": "Joseph Garcia",
+    "dept": "BBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S005",
+    "name": "Ava Martin",
+    "dept": "BBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S006",
+    "name": "Olivia Thompson",
+    "dept": "MBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S007",
+    "name": "Alex Clark",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S008",
+    "name": "Daniel Walker",
+    "dept": "MECH",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S009",
+    "name": "Joseph Hall",
+    "dept": "ECE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S010",
+    "name": "Chris Garcia",
+    "dept": "CIVIL",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S011",
+    "name": "Sophia Taylor",
+    "dept": "MCA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S012",
+    "name": "Emma Lee",
+    "dept": "AIML",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S013",
+    "name": "Alex Martinez",
+    "dept": "MBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S014",
+    "name": "John Jackson",
+    "dept": "MBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S015",
+    "name": "Jane Jackson",
+    "dept": "MECH",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S016",
+    "name": "Joseph White",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S017",
+    "name": "Emma Garcia",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S018",
+    "name": "Michael Martinez",
+    "dept": "MBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S019",
+    "name": "Mia Johnson",
+    "dept": "CIVIL",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S020",
+    "name": "Joseph Anderson",
+    "dept": "EEE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S021",
+    "name": "Olivia Brown",
+    "dept": "IT",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S022",
+    "name": "Emma Garcia",
+    "dept": "CIVIL",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S023",
+    "name": "Emma Lewis",
+    "dept": "MBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S024",
+    "name": "Sarah Anderson",
+    "dept": "MCA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S025",
+    "name": "Olivia Anderson",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S026",
+    "name": "Ava Walker",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S027",
+    "name": "Ava Smith",
+    "dept": "AIML",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S028",
+    "name": "Jane Johnson",
+    "dept": "IT",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S029",
+    "name": "Isabella Thomas",
+    "dept": "MECH",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S030",
+    "name": "Joseph Martin",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S031",
+    "name": "David Jackson",
+    "dept": "MCA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S032",
+    "name": "James Johnson",
+    "dept": "EEE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S033",
+    "name": "Chris Thompson",
+    "dept": "MBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S034",
+    "name": "Sarah Garcia",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S035",
+    "name": "William Johnson",
+    "dept": "ECE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S036",
+    "name": "Mia Thomas",
+    "dept": "IT",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S037",
+    "name": "Daniel Jackson",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S038",
+    "name": "Alex White",
+    "dept": "ECE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S039",
+    "name": "Isabella Thompson",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S040",
+    "name": "Jane Anderson",
+    "dept": "MCA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S041",
+    "name": "Emma Smith",
+    "dept": "MECH",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S042",
+    "name": "Emma Harris",
+    "dept": "BBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S043",
+    "name": "Joseph Walker",
+    "dept": "MCA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S044",
+    "name": "Joseph Lewis",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S045",
+    "name": "John Robinson",
+    "dept": "EEE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S046",
+    "name": "John Anderson",
+    "dept": "BBA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S047",
+    "name": "Mia Brown",
+    "dept": "EEE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S048",
+    "name": "Daniel Brown",
+    "dept": "MCA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S049",
+    "name": "Michael White",
+    "dept": "AIML",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S050",
+    "name": "Alex Harris",
+    "dept": "CSE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S051",
+    "name": "Alex Anderson",
+    "dept": "EEE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S052",
+    "name": "Isabella Harris",
+    "dept": "MCA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S053",
+    "name": "James Lee",
+    "dept": "CIVIL",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S054",
+    "name": "Sarah Anderson",
+    "dept": "CIVIL",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S055",
+    "name": "John Clark",
+    "dept": "MBA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S056",
+    "name": "Sophia Brown",
+    "dept": "MECH",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S057",
+    "name": "Mia Martinez",
+    "dept": "EEE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S058",
+    "name": "Olivia Smith",
+    "dept": "ECE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S059",
+    "name": "Sophia Anderson",
+    "dept": "MCA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S060",
+    "name": "James Robinson",
+    "dept": "CIVIL",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S061",
+    "name": "Olivia Martinez",
+    "dept": "MBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S062",
+    "name": "Emily Rodriguez",
+    "dept": "AIML",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S063",
+    "name": "Sophia Walker",
+    "dept": "MBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S064",
+    "name": "William Lewis",
+    "dept": "CIVIL",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S065",
+    "name": "Ava Lewis",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S066",
+    "name": "Sophia Martin",
+    "dept": "MECH",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S067",
+    "name": "William Thomas",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S068",
+    "name": "Daniel White",
+    "dept": "CIVIL",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S069",
+    "name": "Olivia Thompson",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S070",
+    "name": "Sophia Johnson",
+    "dept": "MCA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S071",
+    "name": "Olivia Martinez",
+    "dept": "ECE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S072",
+    "name": "Sophia Jackson",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S073",
+    "name": "William Anderson",
+    "dept": "AIML",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S074",
+    "name": "Robert Garcia",
+    "dept": "BBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S075",
+    "name": "David Garcia",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S076",
+    "name": "James Anderson",
+    "dept": "AIML",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S077",
+    "name": "Sarah Jackson",
+    "dept": "EEE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S078",
+    "name": "Alex Lewis",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S079",
+    "name": "David Garcia",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S080",
+    "name": "William Anderson",
+    "dept": "EEE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S081",
+    "name": "Joseph Thomas",
+    "dept": "MCA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S082",
+    "name": "Jane Johnson",
+    "dept": "MCA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S083",
+    "name": "Emily Johnson",
+    "dept": "ECE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S084",
+    "name": "Ava White",
+    "dept": "BBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S085",
+    "name": "Jane White",
+    "dept": "AIML",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S086",
+    "name": "William Rodriguez",
+    "dept": "ECE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S087",
+    "name": "Sophia Anderson",
+    "dept": "AIML",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S088",
+    "name": "Emily Smith",
+    "dept": "BBA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S089",
+    "name": "Daniel Lewis",
+    "dept": "ECE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S090",
+    "name": "William Jackson",
+    "dept": "EEE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S091",
+    "name": "Isabella Jackson",
+    "dept": "BBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S092",
+    "name": "Jane Brown",
+    "dept": "EEE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S093",
+    "name": "Sophia Garcia",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S094",
+    "name": "Alex Thomas",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S095",
+    "name": "Alex Harris",
+    "dept": "ECE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S096",
+    "name": "Ava Robinson",
+    "dept": "CIVIL",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S097",
+    "name": "Mia White",
+    "dept": "ECE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S098",
+    "name": "James Smith",
+    "dept": "EEE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S099",
+    "name": "James Robinson",
+    "dept": "EEE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S100",
+    "name": "Sophia Robinson",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S101",
+    "name": "Daniel Lewis",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S102",
+    "name": "Sophia Clark",
+    "dept": "MBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S103",
+    "name": "James Martinez",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S104",
+    "name": "Daniel Martin",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S105",
+    "name": "Olivia Martin",
+    "dept": "AIML",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S106",
+    "name": "Robert Smith",
+    "dept": "AIML",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S107",
+    "name": "James Garcia",
+    "dept": "ECE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S108",
+    "name": "Sarah White",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S109",
+    "name": "Jane Smith",
+    "dept": "EEE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S110",
+    "name": "Daniel Hall",
+    "dept": "MCA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S111",
+    "name": "David Walker",
+    "dept": "ECE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S112",
+    "name": "William Johnson",
+    "dept": "EEE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S113",
+    "name": "Daniel Lewis",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S114",
+    "name": "Olivia Rodriguez",
+    "dept": "ECE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S115",
+    "name": "Sarah Thompson",
+    "dept": "MECH",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S116",
+    "name": "Michael Johnson",
+    "dept": "BBA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S117",
+    "name": "Joseph Anderson",
+    "dept": "MCA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S118",
+    "name": "Jane Lee",
+    "dept": "MCA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S119",
+    "name": "Chris Smith",
+    "dept": "MECH",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S120",
+    "name": "Mia Johnson",
+    "dept": "BBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S121",
+    "name": "Chris Harris",
+    "dept": "MBA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S122",
+    "name": "John Clark",
+    "dept": "CIVIL",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S123",
+    "name": "Sophia Hall",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S124",
+    "name": "Laura Thomas",
+    "dept": "AIML",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S125",
+    "name": "Robert Lewis",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S126",
+    "name": "William White",
+    "dept": "CSE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S127",
+    "name": "John Walker",
+    "dept": "CSE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S128",
+    "name": "Daniel Lewis",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S129",
+    "name": "Sarah Smith",
+    "dept": "ECE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S130",
+    "name": "Emma Smith",
+    "dept": "ECE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S131",
+    "name": "David Martinez",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S132",
+    "name": "John White",
+    "dept": "MCA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S133",
+    "name": "David Jackson",
+    "dept": "CIVIL",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S134",
+    "name": "Sophia Lee",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S135",
+    "name": "Robert Walker",
+    "dept": "MCA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S136",
+    "name": "Robert Smith",
+    "dept": "BBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S137",
+    "name": "Daniel Lewis",
+    "dept": "BBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S138",
+    "name": "Chris Martinez",
+    "dept": "EEE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S139",
+    "name": "David Anderson",
+    "dept": "EEE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S140",
+    "name": "Olivia Robinson",
+    "dept": "IT",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S141",
+    "name": "Michael Lee",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S142",
+    "name": "James Robinson",
+    "dept": "EEE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S143",
+    "name": "Emily Robinson",
+    "dept": "CIVIL",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S144",
+    "name": "David Garcia",
+    "dept": "EEE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S145",
+    "name": "Emily Smith",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S146",
+    "name": "Alex Clark",
+    "dept": "MBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S147",
+    "name": "Daniel Jackson",
+    "dept": "EEE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S148",
+    "name": "James Garcia",
+    "dept": "EEE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S149",
+    "name": "William Martin",
+    "dept": "MECH",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S150",
+    "name": "Michael Garcia",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S151",
+    "name": "Daniel Brown",
+    "dept": "EEE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S152",
+    "name": "Michael Thomas",
+    "dept": "ECE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S153",
+    "name": "William Martin",
+    "dept": "MECH",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S154",
+    "name": "John Anderson",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S155",
+    "name": "David Taylor",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S156",
+    "name": "James Thomas",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S157",
+    "name": "Olivia Lee",
+    "dept": "MCA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S158",
+    "name": "Joseph Clark",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S159",
+    "name": "Jane Smith",
+    "dept": "IT",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S160",
+    "name": "Michael Thompson",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S161",
+    "name": "James Clark",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S162",
+    "name": "Sarah Lewis",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S163",
+    "name": "Daniel Brown",
+    "dept": "MECH",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S164",
+    "name": "Emily Jackson",
+    "dept": "BBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S165",
+    "name": "Daniel Rodriguez",
+    "dept": "BBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S166",
+    "name": "Robert Rodriguez",
+    "dept": "EEE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S167",
+    "name": "Sarah Martin",
+    "dept": "EEE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S168",
+    "name": "Ava Robinson",
+    "dept": "ECE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S169",
+    "name": "Robert White",
+    "dept": "MCA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S170",
+    "name": "William Anderson",
+    "dept": "AIML",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S171",
+    "name": "Emma Rodriguez",
+    "dept": "IT",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S172",
+    "name": "Michael Walker",
+    "dept": "CIVIL",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S173",
+    "name": "David Harris",
+    "dept": "CSE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S174",
+    "name": "Michael Rodriguez",
+    "dept": "BBA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S175",
+    "name": "Daniel Rodriguez",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S176",
+    "name": "Mia Martinez",
+    "dept": "IT",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S177",
+    "name": "Chris Thompson",
+    "dept": "EEE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S178",
+    "name": "David Taylor",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S179",
+    "name": "Robert Clark",
+    "dept": "MCA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S180",
+    "name": "Chris Martin",
+    "dept": "MECH",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S181",
+    "name": "Olivia Martinez",
+    "dept": "CSE",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S182",
+    "name": "Chris Martin",
+    "dept": "ECE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S183",
+    "name": "John Harris",
+    "dept": "MCA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S184",
+    "name": "Sarah Thomas",
+    "dept": "MCA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S185",
+    "name": "Robert Thomas",
+    "dept": "MECH",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S186",
+    "name": "David Smith",
+    "dept": "BBA",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S187",
+    "name": "James Walker",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S188",
+    "name": "William Harris",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S189",
+    "name": "Mia White",
+    "dept": "MBA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S190",
+    "name": "Olivia Taylor",
+    "dept": "CIVIL",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S191",
+    "name": "Isabella Martinez",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S192",
+    "name": "Chris Lee",
+    "dept": "AIML",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S193",
+    "name": "Alex Robinson",
+    "dept": "CIVIL",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S194",
+    "name": "Daniel Jackson",
+    "dept": "MECH",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S195",
+    "name": "Ava Anderson",
+    "dept": "IT",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S196",
+    "name": "Emily Garcia",
+    "dept": "MECH",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S197",
+    "name": "Joseph Rodriguez",
+    "dept": "BBA",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S198",
+    "name": "Ava Hall",
+    "dept": "CSE",
+    "gender": "Female"
+  },
+  {
+    "student_id": "S199",
+    "name": "Ava Thompson",
+    "dept": "AIML",
+    "gender": "Male"
+  },
+  {
+    "student_id": "S200",
+    "name": "Sarah Robinson",
+    "dept": "CSE",
+    "gender": "Female"
+  }
+]
